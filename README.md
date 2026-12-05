@@ -1,6 +1,6 @@
 # Volt releases
 
-Installers for [Volt](https://volt.dev), a fast, local-first API client.
+Installers for Volt, a fast, local-first API client.
 
 Download the latest version from the [Releases](../../releases/latest) page:
 
